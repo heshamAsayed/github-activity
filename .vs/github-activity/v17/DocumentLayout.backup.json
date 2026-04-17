@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\MyWork\\Projects RoadMap.sh\\beginner\\Github-Activity\\github-activity\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39E6957A-0E50-4990-9EC3-26E20D9A350F}|github-activity\\github-activity.csproj|f:\\mywork\\projects roadmap.sh\\beginner\\github-activity\\github-activity\\github-activity\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39E6957A-0E50-4990-9EC3-26E20D9A350F}|github-activity\\github-activity.csproj|solutionrelative:github-activity\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39E6957A-0E50-4990-9EC3-26E20D9A350F}|github-activity\\github-activity.csproj|f:\\mywork\\projects roadmap.sh\\beginner\\github-activity\\github-activity\\github-activity\\utils\\eventformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39E6957A-0E50-4990-9EC3-26E20D9A350F}|github-activity\\github-activity.csproj|solutionrelative:github-activity\\utils\\eventformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39E6957A-0E50-4990-9EC3-26E20D9A350F}|github-activity\\github-activity.csproj|f:\\mywork\\projects roadmap.sh\\beginner\\github-activity\\github-activity\\github-activity\\models\\githubevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39E6957A-0E50-4990-9EC3-26E20D9A350F}|github-activity\\github-activity.csproj|solutionrelative:github-activity\\models\\githubevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39E6957A-0E50-4990-9EC3-26E20D9A350F}|github-activity\\github-activity.csproj|f:\\mywork\\projects roadmap.sh\\beginner\\github-activity\\github-activity\\github-activity\\service\\githubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39E6957A-0E50-4990-9EC3-26E20D9A350F}|github-activity\\github-activity.csproj|solutionrelative:github-activity\\service\\githubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EventFormatter.cs",
+              "DocumentMoniker": "F:\\MyWork\\Projects RoadMap.sh\\beginner\\Github-Activity\\github-activity\\github-activity\\Utils\\EventFormatter.cs",
+              "RelativeDocumentMoniker": "github-activity\\Utils\\EventFormatter.cs",
+              "ToolTip": "F:\\MyWork\\Projects RoadMap.sh\\beginner\\Github-Activity\\github-activity\\github-activity\\Utils\\EventFormatter.cs",
+              "RelativeToolTip": "github-activity\\Utils\\EventFormatter.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABMAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:00:31.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GitHubEvent.cs",
+              "DocumentMoniker": "F:\\MyWork\\Projects RoadMap.sh\\beginner\\Github-Activity\\github-activity\\github-activity\\Models\\GitHubEvent.cs",
+              "RelativeDocumentMoniker": "github-activity\\Models\\GitHubEvent.cs",
+              "ToolTip": "F:\\MyWork\\Projects RoadMap.sh\\beginner\\Github-Activity\\github-activity\\github-activity\\Models\\GitHubEvent.cs",
+              "RelativeToolTip": "github-activity\\Models\\GitHubEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T11:57:50.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GitHubService.cs",
+              "DocumentMoniker": "F:\\MyWork\\Projects RoadMap.sh\\beginner\\Github-Activity\\github-activity\\github-activity\\Service\\GitHubService.cs",
+              "RelativeDocumentMoniker": "github-activity\\Service\\GitHubService.cs",
+              "ToolTip": "F:\\MyWork\\Projects RoadMap.sh\\beginner\\Github-Activity\\github-activity\\github-activity\\Service\\GitHubService.cs",
+              "RelativeToolTip": "github-activity\\Service\\GitHubService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T11:52:16.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\MyWork\\Projects RoadMap.sh\\beginner\\Github-Activity\\github-activity\\github-activity\\Program.cs",
+              "RelativeDocumentMoniker": "github-activity\\Program.cs",
+              "ToolTip": "F:\\MyWork\\Projects RoadMap.sh\\beginner\\Github-Activity\\github-activity\\github-activity\\Program.cs*",
+              "RelativeToolTip": "github-activity\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T11:46:19.827Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
